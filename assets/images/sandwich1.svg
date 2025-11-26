@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="400" height="240">
+  <rect width="200" height="120" rx="8" fill="#f6e3c3" />
+  <rect x="8" y="28" width="184" height="64" rx="6" fill="#fbe9d6" />
+  <ellipse cx="100" cy="60" rx="70" ry="24" fill="#d35400" opacity="0.8" />
+  <text x="100" y="66" font-size="12" text-anchor="middle" fill="#fff">Which Wich</text>
+</svg>

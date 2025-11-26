@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="400" height="240">
+  <rect width="200" height="120" rx="8" fill="#eef9f1" />
+  <path d="M10 80 C40 40, 160 40,190 80 L190 90 L10 90 Z" fill="#2ecc71" />
+  <text x="100" y="70" font-size="10" text-anchor="middle" fill="#075e3a">Fresh</text>
+</svg>
